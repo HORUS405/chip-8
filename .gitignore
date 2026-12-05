@@ -1,0 +1,24 @@
+# Build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.elf
+*.dll
+*.so
+*.dylib
+obj/
+bin/
+build/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
